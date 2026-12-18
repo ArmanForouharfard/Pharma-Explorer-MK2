@@ -4,6 +4,8 @@
 **Project Type:** Pharmaceutical Information Management Web Application
 **Name of the Developer:** Arman Forouharfard
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-6636F7?style=for-the-badge&logo=githubpages&logoColor=white)](https://github.com/ArmanForouharfard/Pharma-Explorer-MK2/index.html)
+
 ## AI Tools and Development Assistance
 
 Several AI-powered tools were used as development assistants during the design, prototyping, implementation, testing, and documentation of Pharma Explorer.
