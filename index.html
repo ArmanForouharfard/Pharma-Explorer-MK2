@@ -1576,8 +1576,49 @@
       const sidebar = document.getElementById('gradesList');
       if(!sidebar) return;
       sidebar.innerHTML = '';
-      
-      gradesData.forEach((grade, index) => {
+
+      const q = String(query || '').trim().toLowerCase();
+      const matchingGrades = gradesData
+        .map((grade, index) => ({ grade, index }))
+        .filter(({ grade }) => {
+          const searchableFields = [
+            grade.name,
+            grade.id,
+            grade.purity,
+            grade.focus,
+            grade.description,
+            ...(Array.isArray(grade.applications) ? grade.applications : []),
+            ...(Array.isArray(grade.apis) ? grade.apis : []),
+            grade.persian?.name,
+            grade.persian?.purity,
+            grade.persian?.focus,
+            grade.persian?.description
+          ];
+
+          return searchableFields
+            .filter(Boolean)
+            .join(' ')
+            .toLowerCase()
+            .includes(q);
+        });
+
+      if(matchingGrades.length === 0) {
+        sidebar.textContent = 'No matching pharmaceutical grades found.';
+        const details = document.getElementById('gradeDetailsBox');
+        if(details) details.textContent = 'No matching pharmaceutical grades found.';
+        return;
+      }
+
+      const selectedIsVisible = matchingGrades.some(
+        item => item.index === selectedGradeIndex
+      );
+
+      if(!selectedIsVisible) {
+        selectedGradeIndex = matchingGrades[0].index;
+        updateHash();
+      }
+
+      matchingGrades.forEach(({ grade, index }) => {
         const item = document.createElement('div');
         item.className = `grade-item ${index === selectedGradeIndex ? 'active' : ''}`;
         item.onclick = () => {
@@ -1585,17 +1626,15 @@
           updateHash();
           renderGrades();
         };
-        
+
         item.innerHTML = `
           <span>${grade.name}</span>
-          <span class="grade-badge">${grade.purity.split(' ')[0]}</span>
+          <span class="grade-badge">${String(grade.purity || '').split(' ')[0]}</span>
         `;
         sidebar.appendChild(item);
       });
-      
-      if(gradesData.length > 0) {
-        displayGradeDetails(gradesData[selectedGradeIndex]);
-      }
+
+      displayGradeDetails(gradesData[selectedGradeIndex]);
     }
 
     function displayGradeDetails(grade) {
@@ -1703,7 +1742,11 @@
       view=b.dataset.view; activeCat=null; query=""; $("q").value="";
       selIndex=0; updateHash(); render();
     });
-    $("q").addEventListener("input",e=>{ query=e.target.value.trim(); if(view !== "grades") renderGrid(); });
+    $("q").addEventListener("input",e=>{
+      query=e.target.value.trim();
+      if(view === "grades") renderGrades();
+      else renderGrid();
+    });
 
     const themeBtn=$("theme");
     function applyTheme(t){ document.documentElement.setAttribute("data-theme",t); try{localStorage.setItem("pharma-theme",t)}catch(e){} }
