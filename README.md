@@ -260,4 +260,6 @@ These AI tools were used as supporting development assistants rather than replac
 
 ---
 
+> **Data Verification Notice:** The pharmaceutical data currently included in Pharma Explorer is still under development and has not yet been fully verified. All records must be independently checked against reliable, authoritative sources before being used for research, formulation, manufacturing, quality control, clinical, or any other practical activity. Do not rely on this application as the sole source of pharmaceutical information.
+
 *Pharma Explorer — Pharmaceutical Information Exploration and Organization*
