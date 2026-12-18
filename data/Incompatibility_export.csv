@@ -1,0 +1,6 @@
+api_code,excipient_code,reason,id,created_date,updated_date,created_by_id,is_sample
+ASA,H2O,Hydrolysis: Aspirin rapidly hydrolyzes in water and liquid vehicles; requires dry processing or moisture protection.,6ae83f8fee78b2d9a9730928,2026-11-02T07:45:19.031000,2026-11-02T07:45:19.031000,6ae83e59e226f7d3b16ae417,FALSE
+ASA,CaSt,Alkaline Hydrolysis: Calcium stearate is basic and can accelerate the degradation of Aspirin in moist conditions similar to magnesium stearate.,6ae83f8fee78b2d9a9730927,2026-11-02T07:45:19.031000,2026-11-02T07:45:19.031000,6ae83e59e226f7d3b16ae417,FALSE
+ASA,MgSt,Alkaline Hydrolysis: Magnesium stearate is basic and accelerates the degradation of Aspirin into salicylic acid and acetic acid in moist conditions.,6ae83f8fee78b2d9a9730926,2026-11-02T07:45:19.031000,2026-11-02T07:45:19.031000,6ae83e59e226f7d3b16ae417,FALSE
+LIS,LAC,Maillard Reaction: Lisinopril contains a primary amine group which reacts with lactose over time.,6ae83f8fee78b2d9a9730925,2026-11-02T07:45:19.031000,2026-11-02T07:45:19.031000,6ae83e59e226f7d3b16ae417,FALSE
+AML,LAC,"Maillard Reaction: Amlodipine is a primary amine and reacts with lactose (a reducing sugar), causing severe brown discoloration and drug degradation.",6ae83f8fee78b2d9a9730924,2026-11-02T07:45:19.031000,2026-11-02T07:45:19.031000,6ae83e59e226f7d3b16ae417,FALSE

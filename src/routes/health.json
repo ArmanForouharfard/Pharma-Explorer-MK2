@@ -1,0 +1,1 @@
+{"status":"success","message":"Pharma Explorer backend is connected to SQLite.","database":"pharma.db","records":{"apis":58,"excipients":59,"pharma_grades":40,"modified_excipient_grades":176,"incompatibilities":5}}
