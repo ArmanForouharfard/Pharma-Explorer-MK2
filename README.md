@@ -99,9 +99,6 @@ The project combines a web-based frontend with a Node.js backend and an SQLite d
 ### Pharmaceutical Grades — Dark Mode
 ![Pharmaceutical Grades](Screenshots/shot%204%20Dark%20mode%20(Grade%20page).png)
 
-### API Health Check
-![API Health Check](Screenshots/shot%205%20(api-healthpage).png)
-
 ## 3. Technologies Used
 
 | Technology | Purpose |
