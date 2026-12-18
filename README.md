@@ -1,4 +1,16 @@
-# Pharma Explorer
+# 💊 Pharma Explorer
+
+<p align="center">
+  <strong>Explore. Organize. Understand Pharmaceutical Information.</strong><br>
+  An educational pharmaceutical information explorer built with Node.js, Express, and SQLite.
+</p>
+
+<p align="center">
+  <a href="https://armanforouharfard.github.io/Pharma-Explorer-MK2/"><img src="https://img.shields.io/badge/🚀_Live_Demo-Open-6636F7?style=for-the-badge" alt="Live Demo"></a>
+  <img src="https://img.shields.io/badge/Version-2.0.0-2563EB?style=for-the-badge" alt="Version 2.0.0">
+  <img src="https://img.shields.io/badge/Project-Educational-0D9488?style=for-the-badge" alt="Educational Project">
+  <img src="https://img.shields.io/badge/Data-Under_Review-D97706?style=for-the-badge" alt="Data Under Review">
+</p>
 
 **Version:** 2.0.0  
 **Project Type:** Pharmaceutical Information Management Web Application  
@@ -16,7 +28,7 @@ The GitHub Pages demo uses the standalone `index.html` in the repository root. I
 
 **Note:** The standalone demo is separate from the full application. To run the database-backed version and use its API endpoints, follow the local installation instructions below.
 
-## Main Features
+## ✨ Main Features
 
 ### Active Pharmaceutical Ingredients (APIs)
 - Browse and search active pharmaceutical ingredients.
@@ -37,7 +49,7 @@ The GitHub Pages demo uses the standalone `index.html` in the repository root. I
 - Navigate between related pharmaceutical information.
 - Use search and filtering functionality to find records.
 
-## Screenshots
+## 🖥️ Screenshots
 
 ### API Explorer — Light Mode
 ![API Explorer Light Mode](Screenshots/shot%201%20white%20mode%20(API%20page).png)
@@ -51,7 +63,7 @@ The GitHub Pages demo uses the standalone `index.html` in the repository root. I
 ### Pharmaceutical Grades — Dark Mode
 ![Pharmaceutical Grades](Screenshots/shot%204%20Dark%20mode%20(Grade%20page).png)
 
-## Technologies Used
+## 🧰 Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -66,7 +78,7 @@ The GitHub Pages demo uses the standalone `index.html` in the repository root. I
 | dotenv | Environment configuration |
 | Supertest | API testing |
 
-## Project Architecture
+## 🏗️ Project Architecture
 
 The full application follows a client-server architecture:
 
@@ -77,7 +89,7 @@ The full application follows a client-server architecture:
 
 The standalone root-level `index.html` is a separate static preview. It contains its own presentation and demo data and does not require the backend.
 
-## Database Overview
+## 🗃️ Database Overview
 
 The application uses five principal data tables:
 
@@ -93,7 +105,7 @@ The database also contains a `test` table, which is not part of the five princip
 
 For further information, see [DATABASE.md](DATABASE.md).
 
-## Installation and Execution
+## ⚙️ Installation and Execution
 
 ### Requirements
 
@@ -141,7 +153,7 @@ Then open [http://localhost:3000](http://localhost:3000) in your browser.
 
 For detailed instructions, see [INSTALLATION.md](INSTALLATION.md).
 
-## API Overview
+## 🔌 API Overview
 
 The backend provides the following GET endpoints:
 
@@ -158,7 +170,7 @@ The backend also includes error handling for unknown API routes, malformed JSON,
 
 For detailed endpoint documentation, see [API.md](API.md).
 
-## Testing
+## 🧪 Testing
 
 The project uses Node.js's built-in test runner.
 
@@ -174,7 +186,7 @@ Additional manual testing has been performed to evaluate application functionali
 
 See [TESTING.md](TESTING.md) for further details.
 
-## Project Structure
+## 📁 Project Structure
 
 ```text
 Pharma-Explorer-MK2/
@@ -207,7 +219,7 @@ Pharma-Explorer-MK2/
 
 The repository may also contain supporting CSV exports and review materials used during data organization.
 
-## Project Scope and Limitations
+## ⚠️ Project Scope and Limitations
 
 Pharma Explorer is an educational and informational software project.
 
@@ -215,7 +227,7 @@ The information presented by the application is intended to support pharmaceutic
 
 The completeness and scientific accuracy of individual records depend on the underlying data sources and subsequent validation.
 
-## AI Tools and Development Assistance
+## 🤖 AI Tools and Development Assistance
 
 Several AI-powered tools were used as development assistants during the design, prototyping, implementation, testing, and documentation of Pharma Explorer. Each tool contributed to different stages of the project's development.
 
@@ -250,7 +262,7 @@ These AI tools were used as supporting development assistants rather than replac
 | Google Gemini | Early design and development assistance |
 | ChatGPT (GPT-6) | Technical guidance, implementation support, testing, and documentation |
 
-## Version Information
+## 📌 Version Information
 
 **Project:** Pharma Explorer  
 **Version:** 2.0.0  
@@ -260,6 +272,7 @@ These AI tools were used as supporting development assistants rather than replac
 
 ---
 
-> **Data Verification Notice:** The pharmaceutical data currently included in Pharma Explorer is still under development and has not yet been fully verified. All records must be independently checked against reliable, authoritative sources before being used for research, formulation, manufacturing, quality control, clinical, or any other practical activity. Do not rely on this application as the sole source of pharmaceutical information.
+> [!WARNING]
+> **🧬 Data Verification Notice:** The pharmaceutical data currently included in Pharma Explorer is still under development and has not yet been fully verified. All records must be independently checked against reliable, authoritative sources before being used for research, formulation, manufacturing, quality control, clinical, or any other practical activity. Do not rely on this application as the sole source of pharmaceutical information.
 
 *Pharma Explorer — Pharmaceutical Information Exploration and Organization*
