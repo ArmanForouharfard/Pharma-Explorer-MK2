@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://armanforouharfard.github.io/Pharma-Explorer-MK2/"><img src="https://img.shields.io/badge/🚀_Live_Demo-Open-6636F7?style=for-the-badge" alt="Live Demo"></a>
+  <a href="https://armanforouharfard.github.io/Pharma-Explorer-MK2/index.html"><img src="https://img.shields.io/badge/🚀_Live_Demo-Open-6636F7?style=for-the-badge" alt="Live Demo"></a>
   <img src="https://img.shields.io/badge/Version-2.0.0-2563EB?style=for-the-badge" alt="Version 2.0.0">
   <img src="https://img.shields.io/badge/Project-Educational-0D9488?style=for-the-badge" alt="Educational Project">
   <img src="https://img.shields.io/badge/Data-Under_Review-D97706?style=for-the-badge" alt="Data Under Review">
