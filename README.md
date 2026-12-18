@@ -85,6 +85,23 @@ The project combines a web-based frontend with a Node.js backend and an SQLite d
 - Navigate between related pharmaceutical information.
 - Use search and filtering functionality to find records.
 
+## Screenshots
+
+### API Explorer — Light Mode
+![API Explorer Light Mode](Screenshots/shot%201%20white%20mode%20(API%20page).png)
+
+### API Explorer — Dark Mode
+![API Explorer Dark Mode](Screenshots/shot%202%20Dark%20mode%20(API%20page).png)
+
+### Excipient Explorer — Dark Mode
+![Excipient Explorer](Screenshots/shot%203%20Dark%20mode%20(Excipient%20page).png)
+
+### Pharmaceutical Grades — Dark Mode
+![Pharmaceutical Grades](Screenshots/shot%204%20Dark%20mode%20(Grade%20page).png)
+
+### API Health Check
+![API Health Check](Screenshots/shot%205%20(api-healthpage).png)
+
 ## 3. Technologies Used
 
 | Technology | Purpose |
