@@ -16,8 +16,6 @@
 **Project Type:** Pharmaceutical Information Management Web Application  
 **Developer:** Arman Forouharfard
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-6636F7?style=for-the-badge&logo=githubpages&logoColor=white)](https://armanforouharfard.github.io/Pharma-Explorer-MK2/)
-
 Pharma Explorer is an educational web application for browsing and exploring structured pharmaceutical information, including active pharmaceutical ingredients (APIs), excipients, pharmaceutical grades, modified excipient grades, and recorded API–excipient incompatibilities.
 
 The repository contains the full Node.js/Express application as well as a standalone HTML demo. The standalone demo is intended as a quick, static preview; it does not connect to the Express API or SQLite database.
